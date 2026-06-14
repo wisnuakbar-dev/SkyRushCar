@@ -1,11 +1,17 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
+using UnityEngine.SceneManagement; // Penting untuk pindah scene
 
-public class Sceneload : MonoBehaviour
-
+public class SceneLoad : MonoBehaviour
 {
-    public void LoadSceneBaru(string sceneName)
+    public void MulaiGame()
     {
-        SceneManager.LoadScene(sceneName);
+        // Pastikan nama "level1" sama persis dengan nama file scene kamu
+        SceneManager.LoadScene("level1");
+    }
+
+    public void KeluarGame()
+    {
+        Application.Quit();
+        Debug.Log("Game Keluar!");
     }
 }

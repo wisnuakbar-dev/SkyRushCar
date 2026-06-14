@@ -404,7 +404,7 @@ MonoBehaviour:
   useMPH: 0
   autoSaveLoadInputRebind: 1
   mobileController: 0
-  mobileControllerEnabled: 0
+  mobileControllerEnabled: 1
   gyroSensitivity: 2.5
   setLayers: 1
   RCCPLayer: RCCP_Vehicle
@@ -431,13 +431,20 @@ MonoBehaviour:
     lensFlareSRP: {fileID: 11400000, guid: 54e5387da1f6fc941b7e12cade99ccbb, type: 2}
     flare: {fileID: 12100000, guid: b2eadc2457f314a4ba64917775883893, type: 2}
   lightBox: {fileID: 72223198486051535, guid: 7b5b8d692e26f7e4ab0f515a7882f95b, type: 3}
-  RCCPMainCamera: {fileID: 2060493299427690371, guid: fdb1354f3bd578d4faaec9dc39e2619c, type: 3}
-  RCCPHoodCamera: {fileID: 1786539850405938176, guid: f187122bd7d945b4182bd1ce47db1b04, type: 3}
-  RCCPWheelCamera: {fileID: 4317606198683106918, guid: 3941f547f9edee0469c16494011c6917, type: 3}
-  RCCPCinematicCamera: {fileID: 6853277956206537754, guid: 533113be8939e0042a81c2bfef8d2643, type: 3}
-  RCCPFixedCamera: {fileID: 2591555967798884715, guid: 19f260b32efeae9448a0f801f53db857, type: 3}
-  RCCPCanvas: {fileID: 7242563728492524846, guid: 679e140928b0c964c92a4fd6d73669c7, type: 3}
-  RCCPTelemetry: {fileID: 5931298226553231135, guid: e06159deea2e788438af7ed9956c660c, type: 3}
+  RCCPMainCamera: {fileID: 2060493299427690371, guid: fdb1354f3bd578d4faaec9dc39e2619c,
+    type: 3}
+  RCCPHoodCamera: {fileID: 1786539850405938176, guid: f187122bd7d945b4182bd1ce47db1b04,
+    type: 3}
+  RCCPWheelCamera: {fileID: 4317606198683106918, guid: 3941f547f9edee0469c16494011c6917,
+    type: 3}
+  RCCPCinematicCamera: {fileID: 6853277956206537754, guid: 533113be8939e0042a81c2bfef8d2643,
+    type: 3}
+  RCCPFixedCamera: {fileID: 2591555967798884715, guid: 19f260b32efeae9448a0f801f53db857,
+    type: 3}
+  RCCPCanvas: {fileID: 7242563728492524846, guid: 679e140928b0c964c92a4fd6d73669c7,
+    type: 3}
+  RCCPTelemetry: {fileID: 5931298226553231135, guid: e06159deea2e788438af7ed9956c660c,
+    type: 3}
   audioMixer: {fileID: 24300002, guid: 1f184b80a5580734490824e8df462002, type: 2}
   engineLowClipOn: {fileID: 8300000, guid: dccc82152f621824c87825d889240b99, type: 3}
   engineLowClipOff: {fileID: 8300000, guid: aceb7ad2900174948b20301ab8ca5823, type: 3}
@@ -479,17 +486,24 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 4ebe01570cad61a40be61693713688b4, type: 3}
   contactParticles: {fileID: 193332, guid: 01d1c0c6e41e0cd408370a38e1548da4, type: 3}
   scratchParticles: {fileID: 193332, guid: 30a3b5f6ca82302478f2f278e151e4ef, type: 3}
-  wheelSparkleParticles: {fileID: 5240681609208784007, guid: 5334e6d9eb50a524791108140788233e, type: 3}
+  wheelSparkleParticles: {fileID: 5240681609208784007, guid: 5334e6d9eb50a524791108140788233e,
+    type: 3}
   exhaustGas: {fileID: 104134, guid: 71646b81456d51f41b855afa0de694ab, type: 3}
-  skidmarksManager: {fileID: 114786316056322602, guid: 60a473c93b29c684784c2783e8f19074, type: 3}
-  wheelBlur: {fileID: 642269834616080727, guid: edfc5608e4637494cb26f896ce1e8d95, type: 3}
+  skidmarksManager: {fileID: 114786316056322602, guid: 60a473c93b29c684784c2783e8f19074,
+    type: 3}
+  wheelBlur: {fileID: 642269834616080727, guid: edfc5608e4637494cb26f896ce1e8d95,
+    type: 3}
   lensFlareData: {fileID: 11400000, guid: 54e5387da1f6fc941b7e12cade99ccbb, type: 2}
   flare: {fileID: 12100000, guid: b2eadc2457f314a4ba64917775883893, type: 2}
-  flarePrefab: {fileID: 7416828820312680700, guid: 4965f6049ff63a043b55c0da994908e3, type: 3}
-  hdrpVolumeProfilePrefab: {fileID: 469843299675766406, guid: cb4f674b37aa99e48be91e3fb1a3d4f8, type: 3}
-  defaultDecalMaterial: {fileID: 2100000, guid: b252fb4fac6eeaf458fab961e66dac63, type: 2}
+  flarePrefab: {fileID: 7416828820312680700, guid: 4965f6049ff63a043b55c0da994908e3,
+    type: 3}
+  hdrpVolumeProfilePrefab: {fileID: 469843299675766406, guid: cb4f674b37aa99e48be91e3fb1a3d4f8,
+    type: 3}
+  defaultDecalMaterial: {fileID: 2100000, guid: b252fb4fac6eeaf458fab961e66dac63,
+    type: 2}
   defaultNeonMaterial: {fileID: 2100000, guid: 5a8bf0c127822fc4facf610a4741e265, type: 2}
-  vehicleColliderMaterial: {fileID: 13400000, guid: 9738edcfa98f23746962bceee4277c70, type: 2}
+  vehicleColliderMaterial: {fileID: 13400000, guid: 9738edcfa98f23746962bceee4277c70,
+    type: 2}
   foldGeneralSettings: 1
   foldBehaviorSettings: 1
   foldControllerSettings: 1
