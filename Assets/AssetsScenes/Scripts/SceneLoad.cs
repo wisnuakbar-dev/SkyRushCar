@@ -38,28 +38,44 @@ using UnityEngine.SceneManagement;
 
 public class SceneLoad : MonoBehaviour
 {
-    public void MulaiGame()
+    public GameObject levelSelectPanel;
+
+    // Variabel statis untuk pengingat
+    public static bool harusBukaPilihLevel = false;
+
+    private void Start()
+    {
+        // Jika baru balik dari finish, otomatis buka panel pilih level
+        if (harusBukaPilihLevel == true)
+        {
+            if (levelSelectPanel != null) 
+            {
+                levelSelectPanel.SetActive(true);
+            }
+            harusBukaPilihLevel = false; // Reset
+        }
+    }
+
+    public void Bukalevel1()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene("level1");
     }
 
-    // Pastikan "level2" di sini huruf L nya KECIL sesuai nama filemu
-        public void PindahKelevel2()
+    public void Bukalevel2()
     {
-        Debug.Log("SAYAAAA DIKLIIIIK!"); // Pesan ini akan muncul di Console
-        Time.timeScale = 1f; 
+        Time.timeScale = 1f;
         SceneManager.LoadScene("level2");
     }
 
-    public void KeMainMenu()
+    public void TampilkanPilihLevel(bool status)
     {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("MainMenu_Pro");
+        if(levelSelectPanel != null) levelSelectPanel.SetActive(status);
     }
 
     public void KeluarGame()
     {
         Application.Quit();
+        Debug.Log("Keluar Game");
     }
 }
